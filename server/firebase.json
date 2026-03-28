@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "source": "server"
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

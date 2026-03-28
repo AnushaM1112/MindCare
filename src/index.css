@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-xl border border-white/50 shadow-xl rounded-3xl;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-700 text-white px-6 py-3 rounded-2xl font-medium hover:from-primary-700 hover:to-primary-800 transform hover:scale-[1.02] transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-white/50 backdrop-blur-sm border border-white/50 text-gray-800 px-6 py-3 rounded-2xl font-medium hover:bg-white hover:shadow-lg transition-all duration-200;
+  }
+  
+  .mood-btn {
+    @apply w-24 h-24 rounded-2xl flex flex-col items-center justify-center text-2xl font-medium transition-all duration-300 hover:scale-110 hover:shadow-2xl border-4;
+  }
+}
